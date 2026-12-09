@@ -165,5 +165,6 @@ Instead of stopping at identifying delivery delays, I worked through the broader
 
 It gave me practical exposure to both the analytical and product sides of solving an operational problem.
 
+---
 
 **Project Focus:** Data Analytics · Product Analytics · Root Cause Analysis · Product Discovery · PRD · Dashboard Development · Product Prototyping
